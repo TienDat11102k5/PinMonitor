@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Theo Dõi Pin</string>
+
+    <!-- Bottom navigation & screen titles -->
+    <string name="nav_overview">Tổng quan</string>
+    <string name="nav_charging">Lần sạc</string>
+    <string name="nav_apps">Ứng dụng</string>
+    <string name="nav_alerts">Cảnh báo</string>
+    <string name="nav_settings">Cài đặt</string>
+
+    <!-- Accessibility descriptions -->
+    <string name="cd_nav_tab_format">Thẻ điều hướng %1$s</string>
+    <string name="cd_battery_status_icon">Biểu tượng trạng thái pin</string>
+    <string name="cd_app_default_icon">Biểu tượng ứng dụng mặc định</string>
+    <string name="cd_chart_24h">Biểu đồ đường mức pin 24 giờ qua</string>
+    <string name="cd_chart_charging_screen">Biểu đồ cột số lần sạc và thời gian màn hình</string>
+    <string name="cd_chart_top_apps">Biểu đồ thanh ngang top 10 ứng dụng ước tính tiêu thụ pin</string>
+
+    <!-- Honesty & empty/unsupported labels -->
+    <string name="label_estimated_badge">Ước tính</string>
+    <string name="label_insufficient_data">Không đủ dữ liệu</string>
+    <string name="label_device_not_supported">Máy không hỗ trợ</string>
+    <string name="label_off_screen_drain">Khi tắt màn hình</string>
+    <string name="label_confidence_high">Tin cậy cao</string>
+    <string name="label_confidence_medium">Tin cậy trung bình</string>
+    <string name="label_confidence_low">Tin cậy thấp</string>
+    <string name="explain_app_estimate_scope">Số liệu theo từng ứng dụng là ước tính khi thiết bị không sạc và đang bật màn hình, bao gồm cả mức tiêu hao của màn hình, kết nối mạng và tiến trình hệ thống trong thời gian bạn sử dụng ứng dụng đó.</string>
+
+    <!-- Offline & Privacy badge -->
+    <string name="offline_badge_title">Hoạt động hoàn toàn ngoại tuyến</string>
+    <string name="offline_badge_desc">Ứng dụng không khai báo quyền Internet, không quảng cáo và không gửi dữ liệu ra ngoài thiết bị.</string>
+
+    <!-- Tracking modes -->
+    <string name="tracking_mode_accurate_title">Theo dõi chính xác</string>
+    <string name="tracking_mode_accurate_desc">Chạy dịch vụ nền nhẹ để lắng nghe sự kiện cắm sạc, bật/tắt màn hình và thay đổi pin. Chỉ lấy mẫu định kỳ khi màn hình sáng và không sạc.</string>
+    <string name="tracking_mode_ultra_saver_title">Siêu tiết kiệm</string>
+    <string name="tracking_mode_ultra_saver_desc">Không chạy dịch vụ nền liên tục, chỉ đồng bộ bằng WorkManager mỗi 15 phút trở lên và khi mở ứng dụng. Lưu ý: có thể bỏ sót lần sạc ngắn, cảnh báo bị trễ và mức ước tính kém chính xác hơn.</string>
+
+    <!-- Permissions -->
+    <string name="perm_usage_title">Cần quyền Truy cập sử dụng</string>
+    <string name="perm_usage_desc">Để thống kê thời gian màn hình sáng và ước tính mức pin theo từng ứng dụng tiền cảnh, bạn cần cấp quyền Truy cập sử dụng (Usage Access) trong Cài đặt hệ thống.</string>
+    <string name="perm_open_settings">Mở Cài đặt</string>
+    <string name="perm_notifications_title">Cần quyền Thông báo</string>
+    <string name="perm_notifications_desc">Cấp quyền thông báo trên Android 13 trở lên để nhận cảnh báo pin yếu, sạc đạt mức hoặc nhiệt độ cao.</string>
+
+    <!-- Charging & screen time labels -->
+    <string name="charge_source_ac">Sạc AC</string>
+    <string name="charge_source_usb">USB</string>
+    <string name="charge_source_wireless">Không dây</string>
+    <string name="charge_source_unknown">Không rõ nguồn</string>
+    <string name="label_plug_count">Số lần cắm sạc</string>
+    <string name="label_equivalent_cycles">Chu kỳ tương đương</string>
+    <string name="label_system_cycle_count">Số chu kỳ hệ thống báo</string>
+
+    <!-- Alerts -->
+    <string name="alert_low_battery">Pin yếu (%1$d%%)</string>
+    <string name="alert_charge_target">Sạc đạt mức (%1$d%%)</string>
+    <string name="alert_high_temp">Nhiệt độ cao (%1$.1f°C)</string>
+    <string name="alert_fast_drain">Tụt pin nhanh (&gt; %1$d%%/giờ)</string>
+    <string name="alert_high_app_usage">Ứng dụng tiêu thụ cao (&gt; %1$d%%/ngày)</string>
+    <string name="alert_quiet_hours">Giờ yên lặng</string>
+
+    <!-- Settings & Language -->
+    <string name="settings_language_title">Ngôn ngữ</string>
+    <string name="settings_language_vi">Tiếng Việt</string>
+    <string name="settings_language_en">English</string>
+    <string name="settings_theme_title">Giao diện</string>
+    <string name="settings_theme_system">Theo hệ thống</string>
+    <string name="settings_theme_light">Sáng</string>
+    <string name="settings_theme_dark">Tối</string>
+    <string name="settings_clear_data">Xóa toàn bộ dữ liệu</string>
+    <string name="settings_clear_data_confirm">Bạn có chắc chắn muốn xóa toàn bộ lịch sử pin, lần sạc và thống kê ứng dụng đã lưu không?</string>
+    <string name="action_confirm">Xác nhận</string>
+    <string name="action_cancel">Hủy</string>
+
+    <!-- Stage 1 shell status -->
+    <string name="stage_architecture_ready">Khung kiến trúc Giai đoạn 1 đã sẵn sàng</string>
+    <string name="stage_overview_placeholder">Màn hình Tổng quan sẽ hiển thị trạng thái pin hiện tại, chu kỳ tương đương và biểu đồ mức pin 24 giờ ở các giai đoạn tiếp theo.</string>
+    <string name="stage_charging_placeholder">Màn hình Lần sạc sẽ lưu và gộp phiên cắm/rút sạc trong 60 giây, nguồn sạc và nhiệt độ cao nhất.</string>
+    <string name="stage_apps_placeholder">Màn hình Ứng dụng sẽ đồng bộ UsageEvents và hiển thị thời gian dùng cùng mức tiêu hao ước tính.</string>
+    <string name="stage_alerts_placeholder">Màn hình Cảnh báo sẽ cho phép bật/tắt và tùy chỉnh ngưỡng pin yếu, sạc đạt mức, nhiệt độ và giờ yên lặng.</string>
+    <string name="stage_settings_subtitle">Chọn ngôn ngữ ngay bên dưới để kiểm tra chuyển đổi song ngữ hoạt động trên mọi phiên bản Android.</string>
+    <string name="label_current_mode">Chế độ hiện tại</string>
+    <string name="label_active_language">Ngôn ngữ đang dùng</string>
+
+    <!-- Foreground service notification & Stage 2 status -->
+    <string name="notif_channel_monitor_name">Theo dõi pin nền</string>
+    <string name="notif_channel_monitor_desc">Thông báo nhẹ giữ bộ lắng nghe sự kiện pin và sạc hoạt động ở chế độ Theo dõi chính xác.</string>
+    <string name="notif_monitor_title">Theo dõi pin đang hoạt động</string>
+    <string name="notif_monitor_sampling_on">Pin %1$d%% • Đang lấy mẫu định kỳ (màn hình sáng)</string>
+    <string name="notif_monitor_charging">Pin %1$d%% • Đang sạc (%2$s)</string>
+    <string name="notif_monitor_idle">Pin %1$d%% • Chế độ chờ tiết kiệm pin</string>
+    <string name="notif_monitor_waiting">Đang chờ dữ liệu pin…</string>
+    <string name="dialog_accurate_first_title">Chế độ Theo dõi chính xác</string>
+    <string name="dialog_accurate_first_body">Ứng dụng bật mặc định dịch vụ nền nhẹ (specialUse) để lắng nghe chính xác lúc cắm/rút sạc và bật/tắt màn hình. Việc lấy mẫu định kỳ chỉ chạy khi màn hình đang sáng và không cắm sạc; khi tắt màn hình ứng dụng dừng lấy mẫu hoàn toàn để tiết kiệm pin. Bạn có thể chuyển sang Siêu tiết kiệm bất kỳ lúc nào trong Cài đặt.</string>
+    <string name="action_got_it">Đã hiểu</string>
+    <string name="action_refresh_now">Đọc pin ngay</string>
+    <string name="label_current_battery">Pin hiện tại</string>
+    <string name="label_temperature">Nhiệt độ</string>
+    <string name="label_voltage">Điện áp</string>
+    <string name="label_current_flow">Dòng điện tức thời</string>
+    <string name="label_charge_counter">Dung lượng còn lại (CHIP)</string>
+    <string name="label_recent_charging_sessions">Các lần sạc gần đây</string>
+    <string name="label_no_charging_sessions">Chưa ghi nhận lần sạc nào.</string>
+    <string name="label_ongoing_charging">Đang sạc</string>
+    <string name="label_recorded_samples">Số mẫu đã lưu</string>
+    <string name="label_recorded_gaps">Khoảng mất dữ liệu đã đánh dấu</string>
+    <string name="label_period_7d">7 ngày qua</string>
+    <string name="format_cycle_equivalent">%.2f chu kỳ</string>
+    <string name="format_temp_c">%.1f°C</string>
+    <string name="format_voltage_mv">%d mV</string>
+    <string name="format_mah">%.0f mAh</string>
+    <string name="format_current_ua">%d µA</string>
+
+    <!-- Stage 3: Screen time, app usage, battery estimation -->
+    <string name="label_screen_on_time">Thời gian màn hình sáng</string>
+    <string name="label_full_capacity">Dung lượng pin đầy</string>
+    <string name="label_capacity_manual_tag">Người dùng nhập</string>
+    <string name="label_capacity_auto_tag">Ước tính trung vị</string>
+    <string name="label_total_discharge">Tổng tiêu hao (không sạc)</string>
+    <string name="label_foreground_time">Thời gian dùng</string>
+    <string name="action_sync_usage">Đồng bộ</string>
+    <string name="format_duration_hm">%1$d giờ %2$d phút</string>
+    <string name="format_duration_ms">%1$d phút %2$d giây</string>
+    <string name="format_percent_decimal">%.1f%%</string>
+    <string name="label_no_app_usage">Chưa có dữ liệu sử dụng ứng dụng trong 7 ngày qua.</string>
+    <string name="label_app_drain_summary">%1$s • %2$s</string>
+
+    <!-- Stage 4: Charts & complete 5-screen UI -->
+    <string name="period_day">Hôm nay</string>
+    <string name="period_7_days">7 ngày</string>
+    <string name="period_30_days">30 ngày</string>
+    <string name="period_all_time">Toàn thời gian</string>
+    <string name="label_period_30d">30 ngày qua</string>
+    <string name="label_period_all_time">Toàn thời gian</string>
+    <string name="note_apps_detail_retention_7d">Lưu ý: Chi tiết theo từng ứng dụng được lưu trong 7 ngày gần nhất; tổng thời gian màn hình và tổng hợp ngày lưu tới 12 tháng.</string>
+    <string name="chart_24h_title">Diễn biến mức pin 24 giờ</string>
+    <string name="chart_24h_legend_charging">Đang sạc</string>
+    <string name="chart_24h_legend_gap">Mất dữ liệu</string>
+    <string name="chart_24h_touch_hint">Chạm hoặc kéo trên biểu đồ để xem mức pin tại từng mốc giờ</string>
+    <string name="chart_24h_selected_point">%1$s • %2$d%% (%3$s)</string>
+    <string name="chart_state_charging">Đang sạc</string>
+    <string name="chart_state_discharging">Không sạc</string>
+    <string name="chart_daily_title">Số lần sạc &amp; Màn hình sáng</string>
+    <string name="chart_daily_legend_charges">Lần sạc</string>
+    <string name="chart_daily_legend_screen">Màn hình sáng</string>
+    <string name="chart_daily_touch_hint">Chạm vào một ngày để xem chi tiết số lần sạc và thời gian sáng</string>
+    <string name="chart_daily_selected_point">%1$s • %2$d lần sạc • %3$s</string>
+    <string name="chart_top_apps_title">Top 10 ứng dụng tiêu thụ pin</string>
+    <string name="chart_metric_mah">mAh</string>
+    <string name="chart_metric_percent">% pin</string>
+    <string name="chart_metric_time">Thời gian</string>
+    <string name="chart_top_apps_touch_hint">Chạm vào thanh ngang để xem chi tiết mức ước tính</string>
+    <string name="chart_top_apps_selected_point">%1$s • %2$s (%3$s)</string>
+    <string name="label_charging_delta">%1$d%% → %2$d%% (+%3$d%%)</string>
+    <string name="label_charging_mah_range">%1$s → %2$s</string>
+    <string name="label_charging_duration">Thời lượng: %1$s</string>
+
+    <!-- Stage 5: Alerts & Settings -->
+    <string name="notif_channel_alerts_name">Cảnh báo pin &amp; nhiệt độ</string>
+    <string name="notif_channel_alerts_desc">Thông báo khi pin yếu, sạc đạt ngưỡng, nhiệt độ cao, tụt pin nhanh hoặc có ứng dụng tiêu thụ bất thường.</string>
+    <string name="perm_notifications_grant">Cấp quyền thông báo</string>
+    <string name="alert_body_low_battery">Mức pin hiện còn %1$d%%, dưới ngưỡng cảnh báo đã đặt.</string>
+    <string name="alert_body_charge_target">Pin đã sạc đạt %1$d%%. Bạn có thể rút sạc nếu muốn bảo vệ pin.</string>
+    <string name="alert_body_high_temp">Nhiệt độ pin hiện tại là %1$.1f°C. Hãy tạm ngưng tác vụ nặng hoặc tháo ốp tản nhiệt.</string>
+    <string name="alert_body_fast_drain">Tốc độ tụt pin ước tính khoảng %1$.1f%%/giờ trong thời gian gần đây.</string>
+    <string name="alert_body_high_app_usage">%1$s ước tính đã dùng %2$.1f%% dung lượng pin trong ngày hôm nay.</string>
+    <string name="alert_quiet_hours_desc">Không gửi thông báo cảnh báo trong khung giờ yên lặng đã chọn.</string>
+    <string name="alert_quiet_start_label">Bắt đầu lúc %1$02d:00</string>
+    <string name="alert_quiet_end_label">Kết thúc lúc %1$02d:00</string>
+    <string name="alert_threshold_percent">Ngưỡng: %1$d%%</string>
+    <string name="alert_threshold_temp">Ngưỡng: %1$.1f°C</string>
+    <string name="alert_threshold_rate">Ngưỡng: &gt; %1$d%%/giờ</string>
+    <string name="alert_threshold_app_day">Ngưỡng: &gt; %1$d%%/ngày</string>
+    <string name="alert_history_title">Lịch sử cảnh báo gần đây</string>
+    <string name="alert_history_empty">Chưa có cảnh báo nào được kích hoạt.</string>
+    <string name="settings_sampling_title">Chu kỳ lấy mẫu (khi màn hình sáng &amp; không sạc)</string>
+    <string name="settings_sampling_value">%1$d giây</string>
+    <string name="settings_capacity_title">Dung lượng pin đầy (mAh)</string>
+    <string name="settings_capacity_hint">Để trống để tự ước tính bằng trung vị CHIP</string>
+    <string name="settings_capacity_save">Lưu dung lượng</string>
+    <string name="settings_capacity_auto">Dùng tự ước tính</string>
+    <string name="settings_capacity_error">Vui lòng nhập giá trị hợp lệ từ 800 đến 20.000 mAh hoặc bỏ trống.</string>
+    <string name="settings_capacity_saved">Đã lưu dung lượng pin đầy.</string>
+    <string name="settings_clear_data_done">Đã xóa toàn bộ dữ liệu theo dõi.</string>
+
+    <!-- Battery wear / health estimation -->
+    <string name="label_battery_wear_title">Độ chai pin</string>
+    <string name="label_battery_wear_value">Đã chai: %1$.1f%% • Còn lại: %2$.1f%%</string>
+    <string name="label_battery_wear_detail">Ước tính %1$.0f mAh / thiết kế %2$.0f mAh</string>
+    <string name="label_design_capacity_missing">Chưa nhập dung lượng thiết kế ban đầu (mAh) để tính độ chai.</string>
+    <string name="action_set_design_capacity">Nhập dung lượng gốc</string>
+    <string name="settings_design_capacity_title">Dung lượng thiết kế ban đầu (mAh)</string>
+    <string name="settings_design_capacity_hint">Ví dụ: 5000 (theo thông số hãng khi pin mới)</string>
+    <string name="settings_design_capacity_save">Lưu dung lượng gốc</string>
+    <string name="settings_design_capacity_clear">Xóa dung lượng gốc</string>
+    <string name="settings_design_capacity_saved">Đã lưu dung lượng thiết kế ban đầu.</string>
+    <string name="dialog_design_capacity_explain">Android không có API công khai đọc dung lượng gốc (app không dùng root hay API ẩn). Hãy chọn nhanh mức phổ biến hoặc nhập theo thông số máy:</string>
+    <string name="preset_mah_format">%1$d mAh</string>
+</resources>

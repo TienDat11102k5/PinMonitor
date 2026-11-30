@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Battery Monitor</string>
+
+    <!-- Bottom navigation & screen titles -->
+    <string name="nav_overview">Overview</string>
+    <string name="nav_charging">Charging</string>
+    <string name="nav_apps">Apps</string>
+    <string name="nav_alerts">Alerts</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Accessibility descriptions -->
+    <string name="cd_nav_tab_format">Navigation tab %1$s</string>
+    <string name="cd_battery_status_icon">Battery status icon</string>
+    <string name="cd_app_default_icon">Default application icon</string>
+    <string name="cd_chart_24h">24-hour battery level line chart</string>
+    <string name="cd_chart_charging_screen">Charging sessions and screen time bar chart</string>
+    <string name="cd_chart_top_apps">Top 10 estimated battery-consuming apps horizontal bar chart</string>
+
+    <!-- Honesty & empty/unsupported labels -->
+    <string name="label_estimated_badge">Estimated</string>
+    <string name="label_insufficient_data">Insufficient data</string>
+    <string name="label_device_not_supported">Not supported on device</string>
+    <string name="label_off_screen_drain">While screen off</string>
+    <string name="label_confidence_high">High confidence</string>
+    <string name="label_confidence_medium">Medium confidence</string>
+    <string name="label_confidence_low">Low confidence</string>
+    <string name="explain_app_estimate_scope">Per-app figures are estimates calculated while unplugged with the screen on. They include display, network, and system overhead occurring while using each app.</string>
+
+    <!-- Offline & Privacy badge -->
+    <string name="offline_badge_title">100% Offline Operation</string>
+    <string name="offline_badge_desc">No INTERNET permission declared, no ads, and no data ever leaves your device.</string>
+
+    <!-- Tracking modes -->
+    <string name="tracking_mode_accurate_title">Accurate Tracking</string>
+    <string name="tracking_mode_accurate_desc">Runs a lightweight background service for charger, screen, and battery state broadcasts. Periodic sampling runs only when the screen is on and unplugged.</string>
+    <string name="tracking_mode_ultra_saver_title">Ultra Battery Saver</string>
+    <string name="tracking_mode_ultra_saver_desc">No continuous background service; syncs via WorkManager every 15+ minutes and when opening the app. Note: short charges may be missed, alerts delayed, and estimates less accurate.</string>
+
+    <!-- Permissions -->
+    <string name="perm_usage_title">Usage Access Required</string>
+    <string name="perm_usage_desc">To measure screen-on time and estimate battery usage per foreground app, please grant Usage Access in system Settings.</string>
+    <string name="perm_open_settings">Open Settings</string>
+    <string name="perm_notifications_title">Notification Permission Required</string>
+    <string name="perm_notifications_desc">Grant notification permission on Android 13+ to receive low battery, charge target, and high temperature alerts.</string>
+
+    <!-- Charging & screen time labels -->
+    <string name="charge_source_ac">AC Charger</string>
+    <string name="charge_source_usb">USB</string>
+    <string name="charge_source_wireless">Wireless</string>
+    <string name="charge_source_unknown">Unknown source</string>
+    <string name="label_plug_count">Plug-in count</string>
+    <string name="label_equivalent_cycles">Equivalent cycles</string>
+    <string name="label_system_cycle_count">System-reported cycle count</string>
+
+    <!-- Alerts -->
+    <string name="alert_low_battery">Low battery (%1$d%%)</string>
+    <string name="alert_charge_target">Charge target reached (%1$d%%)</string>
+    <string name="alert_high_temp">High temperature (%1$.1f°C)</string>
+    <string name="alert_fast_drain">Fast battery drain (&gt; %1$d%%/hr)</string>
+    <string name="alert_high_app_usage">High app usage (&gt; %1$d%%/day)</string>
+    <string name="alert_quiet_hours">Quiet hours</string>
+
+    <!-- Settings & Language -->
+    <string name="settings_language_title">Language</string>
+    <string name="settings_language_vi">Tiếng Việt</string>
+    <string name="settings_language_en">English</string>
+    <string name="settings_theme_title">Theme</string>
+    <string name="settings_theme_system">Follow system</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_clear_data">Clear all data</string>
+    <string name="settings_clear_data_confirm">Are you sure you want to delete all saved battery history, charging sessions, and app statistics?</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_cancel">Cancel</string>
+
+    <!-- Stage 1 shell status -->
+    <string name="stage_architecture_ready">Stage 1 architecture scaffold is ready</string>
+    <string name="stage_overview_placeholder">Overview will display current battery state, equivalent cycles, and the 24-hour battery chart in upcoming stages.</string>
+    <string name="stage_charging_placeholder">Charging will record and merge plug-in sessions within 60 seconds, charger source, and peak temperature.</string>
+    <string name="stage_apps_placeholder">Apps will sync UsageEvents and show foreground time with estimated battery drain.</string>
+    <string name="stage_alerts_placeholder">Alerts will let you toggle and configure thresholds for low battery, charge target, temperature, and quiet hours.</string>
+    <string name="stage_settings_subtitle">Switch languages below to verify bilingual support across all Android versions.</string>
+    <string name="label_current_mode">Current mode</string>
+    <string name="label_active_language">Active language</string>
+
+    <!-- Foreground service notification & Stage 2 status -->
+    <string name="notif_channel_monitor_name">Background Battery Monitor</string>
+    <string name="notif_channel_monitor_desc">Low-priority notification keeping battery and charger event listeners active in Accurate Tracking mode.</string>
+    <string name="notif_monitor_title">Battery Monitor Active</string>
+    <string name="notif_monitor_sampling_on">Battery %1$d%% • Periodic sampling active (screen on)</string>
+    <string name="notif_monitor_charging">Battery %1$d%% • Charging (%2$s)</string>
+    <string name="notif_monitor_idle">Battery %1$d%% • Power-saving standby</string>
+    <string name="notif_monitor_waiting">Waiting for battery reading…</string>
+    <string name="dialog_accurate_first_title">Accurate Tracking Mode</string>
+    <string name="dialog_accurate_first_body">A lightweight specialUse foreground service is enabled by default to accurately capture charger and screen events. Periodic sampling runs only while the screen is on and unplugged; when the screen turns off, sampling stops completely to save battery. You can switch to Ultra Battery Saver anytime in Settings.</string>
+    <string name="action_got_it">Got it</string>
+    <string name="action_refresh_now">Read battery now</string>
+    <string name="label_current_battery">Current battery</string>
+    <string name="label_temperature">Temperature</string>
+    <string name="label_voltage">Voltage</string>
+    <string name="label_current_flow">Instant current</string>
+    <string name="label_charge_counter">Remaining charge (IC)</string>
+    <string name="label_recent_charging_sessions">Recent charging sessions</string>
+    <string name="label_no_charging_sessions">No charging sessions recorded yet.</string>
+    <string name="label_ongoing_charging">Charging</string>
+    <string name="label_recorded_samples">Saved samples</string>
+    <string name="label_recorded_gaps">Marked data gaps</string>
+    <string name="label_period_7d">Last 7 days</string>
+    <string name="format_cycle_equivalent">%.2f cycles</string>
+    <string name="format_temp_c">%.1f°C</string>
+    <string name="format_voltage_mv">%d mV</string>
+    <string name="format_mah">%.0f mAh</string>
+    <string name="format_current_ua">%d µA</string>
+
+    <!-- Stage 3: Screen time, app usage, battery estimation -->
+    <string name="label_screen_on_time">Screen-on time</string>
+    <string name="label_full_capacity">Full battery capacity</string>
+    <string name="label_capacity_manual_tag">User-entered</string>
+    <string name="label_capacity_auto_tag">Median estimate</string>
+    <string name="label_total_discharge">Total discharge (unplugged)</string>
+    <string name="label_foreground_time">Foreground time</string>
+    <string name="action_sync_usage">Sync</string>
+    <string name="format_duration_hm">%1$dh %2$dm</string>
+    <string name="format_duration_ms">%1$dm %2$ds</string>
+    <string name="format_percent_decimal">%.1f%%</string>
+    <string name="label_no_app_usage">No app usage data recorded in the last 7 days.</string>
+    <string name="label_app_drain_summary">%1$s • %2$s</string>
+
+    <!-- Stage 4: Charts & complete 5-screen UI -->
+    <string name="period_day">Today</string>
+    <string name="period_7_days">7 days</string>
+    <string name="period_30_days">30 days</string>
+    <string name="period_all_time">All time</string>
+    <string name="label_period_30d">Last 30 days</string>
+    <string name="label_period_all_time">All time</string>
+    <string name="note_apps_detail_retention_7d">Note: Per-app detailed usage is retained for the last 7 days; daily screen-on and summary totals are retained for up to 12 months.</string>
+    <string name="chart_24h_title">24-hour battery level</string>
+    <string name="chart_24h_legend_charging">Charging</string>
+    <string name="chart_24h_legend_gap">Data gap</string>
+    <string name="chart_24h_touch_hint">Tap or drag on the chart to inspect battery level over time</string>
+    <string name="chart_24h_selected_point">%1$s • %2$d%% (%3$s)</string>
+    <string name="chart_state_charging">Charging</string>
+    <string name="chart_state_discharging">Unplugged</string>
+    <string name="chart_daily_title">Charges &amp; Screen-on time</string>
+    <string name="chart_daily_legend_charges">Charges</string>
+    <string name="chart_daily_legend_screen">Screen on</string>
+    <string name="chart_daily_touch_hint">Tap a day bar to view charge count and screen-on duration</string>
+    <string name="chart_daily_selected_point">%1$s • %2$d charges • %3$s</string>
+    <string name="chart_top_apps_title">Top 10 battery-consuming apps</string>
+    <string name="chart_metric_mah">mAh</string>
+    <string name="chart_metric_percent">% cap</string>
+    <string name="chart_metric_time">Time</string>
+    <string name="chart_top_apps_touch_hint">Tap a bar to inspect estimated battery usage</string>
+    <string name="chart_top_apps_selected_point">%1$s • %2$s (%3$s)</string>
+    <string name="label_charging_delta">%1$d%% → %2$d%% (+%3$d%%)</string>
+    <string name="label_charging_mah_range">%1$s → %2$s</string>
+    <string name="label_charging_duration">Duration: %1$s</string>
+
+    <!-- Stage 5: Alerts & Settings -->
+    <string name="notif_channel_alerts_name">Battery &amp; Temperature Alerts</string>
+    <string name="notif_channel_alerts_desc">Alerts for low battery, charge target reached, high temperature, fast drain, or high daily app usage.</string>
+    <string name="perm_notifications_grant">Grant notification permission</string>
+    <string name="alert_body_low_battery">Battery is now at %1$d%%, below your configured threshold.</string>
+    <string name="alert_body_charge_target">Battery has reached %1$d%%. You may unplug to help preserve battery longevity.</string>
+    <string name="alert_body_high_temp">Battery temperature is %1$.1f°C. Consider pausing heavy tasks.</string>
+    <string name="alert_body_fast_drain">Recent discharge rate is estimated at %1$.1f%%/hr.</string>
+    <string name="alert_body_high_app_usage">%1$s is estimated to have used %2$.1f%% of battery capacity today.</string>
+    <string name="alert_quiet_hours_desc">Suppress alert notifications during the selected quiet hours window.</string>
+    <string name="alert_quiet_start_label">Starts at %1$02d:00</string>
+    <string name="alert_quiet_end_label">Ends at %1$02d:00</string>
+    <string name="alert_threshold_percent">Threshold: %1$d%%</string>
+    <string name="alert_threshold_temp">Threshold: %1$.1f°C</string>
+    <string name="alert_threshold_rate">Threshold: &gt; %1$d%%/hr</string>
+    <string name="alert_threshold_app_day">Threshold: &gt; %1$d%%/day</string>
+    <string name="alert_history_title">Recent alert history</string>
+    <string name="alert_history_empty">No alerts have been triggered yet.</string>
+    <string name="settings_sampling_title">Sampling interval (screen on &amp; unplugged)</string>
+    <string name="settings_sampling_value">%1$d s</string>
+    <string name="settings_capacity_title">Full battery capacity (mAh)</string>
+    <string name="settings_capacity_hint">Leave blank for automatic IC median estimate</string>
+    <string name="settings_capacity_save">Save capacity</string>
+    <string name="settings_capacity_auto">Use auto estimate</string>
+    <string name="settings_capacity_error">Please enter a valid value between 800 and 20,000 mAh, or leave blank.</string>
+    <string name="settings_capacity_saved">Full battery capacity saved.</string>
+    <string name="settings_clear_data_done">All tracking data has been cleared.</string>
+
+    <!-- Battery wear / health estimation -->
+    <string name="label_battery_wear_title">Battery wear</string>
+    <string name="label_battery_wear_value">Wear: %1$.1f%% • Health: %2$.1f%%</string>
+    <string name="label_battery_wear_detail">Est. %1$.0f mAh / design %2$.0f mAh</string>
+    <string name="label_design_capacity_missing">Enter original design capacity (mAh) to calculate wear.</string>
+    <string name="action_set_design_capacity">Set design capacity</string>
+    <string name="settings_design_capacity_title">Original design capacity (mAh)</string>
+    <string name="settings_design_capacity_hint">Example: 5000 (manufacturer new-battery spec)</string>
+    <string name="settings_design_capacity_save">Save design capacity</string>
+    <string name="settings_design_capacity_clear">Clear design capacity</string>
+    <string name="settings_design_capacity_saved">Original design capacity saved.</string>
+    <string name="dialog_design_capacity_explain">Android has no public API for factory design capacity (no root or hidden APIs used). Pick a common capacity or enter your device specification:</string>
+    <string name="preset_mah_format">%1$d mAh</string>
+</resources>
